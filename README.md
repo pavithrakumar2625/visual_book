@@ -8,13 +8,7 @@
 
 Booktures reads your PDF, EPUB or text file, keeps a *character bible* so faces and clothes stay consistent, and paints every page in one art style. It runs on your machine. Use the built-in local model, connect a cloud API, or write a 30-line plugin for anything else.
 
-[Quick start](#quick-start) · [Models](#models) · [Plugins](#plugins) · [CLI](#command-line) · [Docker](#docker) · [How it works](#how-it-works) · [Plugin guide](docs/PLUGINS.md)
-
-[![CI](https://github.com/pronzzz/booktures/actions/workflows/ci.yml/badge.svg)](https://github.com/pronzzz/booktures/actions/workflows/ci.yml)
-![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab)
-[![MIT](https://img.shields.io/badge/license-MIT-e5a55b)](LICENSE)
-[![Buy me a coffee](https://img.shields.io/badge/buy_me_a_coffee-e5a55b?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/navz.co)
-
+\
 <img src="docs/screenshots/library.jpg" alt="The Booktures library: an upload panel with art-style choices and three illustrated books" />
 
 </div>
@@ -213,13 +207,3 @@ cd frontend && npm ci && npm run dev       # web app with hot reload
 
 The tests run every provider against a local mock server, and cover the PDF, EPUB and Markdown parsers, the story pipeline, plugin loading and the HTTP API. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Notes
-
-- The SD-Turbo weights are published by Stability AI under the [Stability AI Community License](https://huggingface.co/stabilityai/sd-turbo/blob/main/LICENSE.md), not the MIT license that covers this project. Check its terms before using it commercially. Other models you plug in have their own licenses too.
-- The demo stories in `samples/` and `booktures/samples/` were written for this project. All of the screenshots above were painted locally by SD-Turbo, with the offline analyzer as the story model.
-
-## License
-
-[MIT](LICENSE) © Pranav Dwivedi
-
-If Booktures brought a book to life for you, you can [buy me a coffee](https://buymeacoffee.com/navz.co).
